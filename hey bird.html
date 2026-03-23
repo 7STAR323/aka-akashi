@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate Apology to Santosh Bhai ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #ec4899;
+            --bg-grad: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: var(--bg-grad);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 1000px;
+        }
+
+        /* Ambient Bokeh Particles */
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            pointer-events: none;
+            z-index: 0;
+            animation: floatParticle var(--d) linear infinite;
+        }
+
+        @keyframes floatParticle {
+            from { transform: translateY(110vh) scale(0); opacity: 0; }
+            50% { opacity: 0.3; }
+            to { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+        }
+
+        /* Cinematic Parrot Animation */
+        .parrot {
+            position: absolute;
+            font-size: 4rem;
+            z-index: 5;
+            pointer-events: none;
+            filter: drop-shadow(0 15px 15px rgba(0,0,0,0.3));
+            animation: cinematicFlight var(--time) ease-in-out infinite alternate;
+        }
+
+        @keyframes cinematicFlight {
+            0% { transform: translate(-15vw, 20vh) rotate(10deg) scaleX(1); }
+            33% { transform: translate(40vw, 10vh) rotate(-5deg) scaleX(1); }
+            66% { transform: translate(70vw, 60vh) rotate(15deg) scaleX(1); }
+            100% { transform: translate(115vw, 30vh) rotate(-10deg) scaleX(1); }
+        }
+
+        .wing {
+            display: inline-block;
+            animation: flapping 0.25s ease-in-out infinite alternate;
+        }
+
+        @keyframes flapping {
+            from { transform: translateY(0) rotate(0); }
+            to { transform: translateY(-15px) rotate(5deg); }
+        }
+
+        /* High-End Glassmorphism Card */
+        .screen {
+            display: none;
+            opacity: 0;
+            transform: rotateX(10deg) translateY(50px);
+            transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);
+            text-align: center;
+            padding: 4rem 3rem;
+            max-width: 700px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border-radius: 60px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+            z-index: 10;
+            color: white;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .screen.active {
+            display: block;
+            opacity: 1;
+            transform: rotateX(0) translateY(0);
+        }
+
+        /* Typography Enhancements */
+        .highlight-gold {
+            background: linear-gradient(to right, #fde68a, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .highlight-pink {
+            background: linear-gradient(to right, #f472b6, #db2777);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .handwritten {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+        }
+
+        /* Button: Masterpiece Style */
+        .btn-premium {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            padding: 20px 50px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+            margin-top: 2.5rem;
+        }
+
+        .btn-premium:hover {
+            background: white;
+            color: #0f172a;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 255, 255, 0.2);
+        }
+
+        .heartbeat {
+            display: inline-block;
+            animation: heartBeatAnimation 1.2s infinite;
+        }
+
+        @keyframes heartBeatAnimation {
+            0% { transform: scale(1); }
+            14% { transform: scale(1.3); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.15); }
+            70% { transform: scale(1); }
+        }
+
+        /* Dodge Logic Styles */
+        #btnNo {
+            background: #ef4444;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 100px;
+            font-weight: 900;
+            position: absolute;
+            border: none;
+            cursor: pointer;
+            z-index: 20;
+            box-shadow: 0 10px 30px rgba(239, 68, 68, 0.4);
+        }
+
+        #btnYes {
+            background: #10b981;
+            color: white;
+            padding: 15px 50px;
+            border-radius: 100px;
+            font-weight: 900;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+        }
+
+        /* Glitch/Focus Animation */
+        .text-focus {
+            animation: textFocus 2s ease-out;
+        }
+
+        @keyframes textFocus {
+            from { filter: blur(20px); opacity: 0; letter-spacing: 10px; }
+            to { filter: blur(0); opacity: 1; letter-spacing: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cinematic Parrots -->
+    <div class="parrot" style="--time: 15s; top: 10%;"><span class="wing">🦜</span></div>
+    <div class="parrot" style="--time: 22s; top: 50%; animation-delay: -7s;"><span class="wing">🦜</span></div>
+    <div class="parrot" style="--time: 18s; top: 80%; animation-delay: -3s;"><span class="wing">🦜</span></div>
+
+    <!-- Screen 1 -->
+<div id="screen1" class="screen active text-focus">
+    <p class="handwritten text-indigo-400 mb-2">Dedicated to my Brother</p>
+    <h1 class="text-6xl font-black mb-6 tracking-tighter">
+        akashi <span class="highlight-gold">bhaw</span>
+    </h1>
+
+    <div class="text-7xl mb-8 heartbeat">✨❤️✨</div>
+
+    <p class="text-xl text-gray-300 font-medium leading-relaxed">
+        Duniya mein dosti toh bahut milti hai, par <br>
+        <span class="text-white font-black text-2xl">
+            Bhai jaisa dil sirf tere paas hai.
+        </span>
+    </p>
+
+    <button class="btn-premium" onclick="nextScreen(1,2)">
+        Please Sunna Bhai...
+    </button>
+</div>
+
+<!-- Screen 2 -->
+<div id="screen2" class="screen">
+    <div class="text-6xl mb-8">⛈️</div>
+
+    <h1 class="text-4xl font-black mb-8 leading-tight">
+        Mujhe Pata Hai Maine <br>
+        <span class="highlight-pink italic">TERA DIL DUKHAYA</span> Hai...
+    </h1>
+
+    <div class="space-y-6 text-lg text-gray-300 font-semibold italic">
+        <p>"tu mere se baat kyu nhi kar rha idk"</p>
+        <p class="text-white text-2xl font-bold">Par main jaanta hu be...</p>
+        <p>"Kahin na kahin tujhe bura laga hoga."</p>
+    </div>
+
+    <p class="mt-8 text-gray-400">
+        meri galti h, mere ko kick nhi karna tha.  
+        idk mera dimagh bohot messed up tha... sorry bhai.
+    </p>
+
+    <button class="btn-premium" onclick="nextScreen(2,3)">Aur</button>
+</div>
+
+<!-- Screen 3 -->
+<div id="screen3" class="screen">
+    <div class="text-6xl mb-8">🌌</div>
+
+    <h1 class="text-4xl font-black mb-6">
+        Puri Duniya Ek Taraf, <br>
+        <span class="highlight-gold">TERA SAATH</span> Ek Taraf!
+    </h1>
+
+    <div class="bg-white/5 p-8 rounded-[40px] border border-white/10 mb-8 backdrop-blur-md">
+        <p class="text-xl text-indigo-200 font-bold italic leading-relaxed">
+            "ye sab toh hota rehta h na... chod na be  
+            kick se kya bura maan raha h... <br><br>
+            Par fir bhi sorry bro,  
+            mere ko baad mai regret hua tha... sorry."
+        </p>
+    </div>
+
+    <p class="text-gray-300 text-lg">
+        Tu sirf bestfriend nahi, tu <span class="highlight-pink">bhai h</span> mera.
+    </p>
+
+    <button class="btn-premium" onclick="nextScreen(3,4)">
+        maf karde be 😔
+    </button>
+</div>
+
+<!-- Screen 4 -->
+<div id="screen4" class="screen">
+    <div class="text-7xl mb-8 heartbeat">🥺</div>
+
+    <h1 class="text-6xl font-black mb-6 uppercase tracking-tighter">
+        SO SORRY!
+    </h1>
+
+    <p class="text-2xl text-indigo-100 font-bold mb-12">
+        Main dil se galti maanta hu.
+    </p>
+
+    <div class="flex justify-center items-center gap-16 relative h-28">
+        <button id="btnYes" onclick="celebrate()">chal tik koi na</button>
+        <button id="btnNo" onmouseover="dodge()" ontouchstart="dodge()">NAHI 😤</button>
+    </div>
+</div>
+
+<!-- Screen 5 -->
+<div id="screen5" class="screen">
+    <div class="text-7xl mb-8">🥂✨🫂</div>
+
+    <h1 class="text-5xl font-black mb-6 text-green-400">
+        Thank You Bhai ❤️
+    </h1>
+
+    <p class="text-2xl text-white font-bold mb-8">
+        ab samajh aa gaya kisi ko hurt karne se kitna hurt hota hai
+    </p>
+
+    <div class="handwritten text-5xl text-pink-400 mt-10">
+        "ab kisi ko hurt karke reh nahi pata... sorry!"
+    </div>
+
+    <p class="mt-12 text-gray-500 font-bold tracking-widest uppercase">
+       or bsdk kuch bhi mat samajhyo tere ko sahi mai mera bohot aacha dost manta hu isliya mana rha hu mc
+    </p>
+</div>
+
+    <script>
+        // Create bokeh particles
+        const particleCount = 25;
+        for (let i = 0; i < particleCount; i++) {
+            const p = document.createElement('div');
+            p.className = 'particle';
+            const size = Math.random() * 80 + 20;
+            p.style.width = size + 'px';
+            p.style.height = size + 'px';
+            p.style.left = Math.random() * 100 + 'vw';
+            p.style.setProperty('--d', (Math.random() * 10 + 10) + 's');
+            p.style.animationDelay = (Math.random() * 20) + 's';
+            document.body.appendChild(p);
+        }
+
+        function nextScreen(curr, next) {
+            const currentScreen = document.getElementById('screen' + curr);
+            const nextScreen = document.getElementById('screen' + next);
+            
+            currentScreen.classList.remove('active');
+            setTimeout(() => {
+                currentScreen.style.display = 'none';
+                nextScreen.style.display = 'block';
+                setTimeout(() => {
+                    nextScreen.classList.add('active');
+                }, 50);
+            }, 800);
+        }
+
+        function dodge() {
+            const btn = document.getElementById('btnNo');
+            const container = document.getElementById('screen4');
+            const rect = container.getBoundingClientRect();
+            
+            // Complex dodge physics within the card
+            const maxX = (rect.width / 2) - btn.offsetWidth;
+            const maxY = (rect.height / 2) - btn.offsetHeight;
+
+            const randomX = (Math.random() - 0.5) * rect.width * 0.9;
+            const randomY = (Math.random() - 0.5) * rect.height * 0.7;
+
+            btn.style.transform = `translate(${randomX}px, ${randomY}px) scale(0.9) rotate(${Math.random() * 20 - 10}deg)`;
+        }
+
+        function celebrate() {
+            nextScreen(4, 5);
+            // Ultra Confetti Implementation
+            const colors = ['#6366f1', '#ec4899', '#10b981', '#f59e0b', '#ffffff'];
+            for (let i = 0; i < 150; i++) {
+                setTimeout(() => {
+                    const c = document.createElement('div');
+                    c.style.position = 'fixed';
+                    c.style.width = '12px';
+                    c.style.height = '12px';
+                    c.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    c.style.left = Math.random() * 100 + 'vw';
+                    c.style.top = '-20px';
+                    c.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+                    c.style.zIndex = '1000';
+                    document.body.appendChild(c);
+
+                    const anim = c.animate([
+                        { transform: 'translateY(0) rotate(0deg) scale(1)', opacity: 1 },
+                        { transform: `translateY(110vh) rotate(${Math.random() * 720}deg) scale(0)`, opacity: 0 }
+                    ], {
+                        duration: Math.random() * 4000 + 3000,
+                        easing: 'cubic-bezier(0, .5, .5, 1)'
+                    });
+
+                    anim.onfinish = () => c.remove();
+                }, i * 15);
+            }
+        }
+    </script>
+</body>
+</html>
